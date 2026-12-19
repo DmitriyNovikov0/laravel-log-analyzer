@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# PyInstaller
+build/
+dist/
+src/build/
+src/dist/
+
+# IDE
+.idea/
+.vscode/
+
+# Local / personal
+_backup_*/
+ДОРОЖНАЯ_КАРТА_И_ИТОГИ.md
+*.log
+
+.github

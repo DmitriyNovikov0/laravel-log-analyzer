@@ -1,0 +1,29 @@
+[project]
+name = "laravel-log-analyzer"
+version = "1.1.0"
+description = "Desktop GUI analyzer for Laravel / Monolog logs (PySide6)"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+extend-exclude = ["_backup_*", "build", "dist"]
+
+[tool.ruff.lint]
+# pyflakes, pycodestyle errors, import order, bugbear, pyupgrade
+select = ["F", "E9", "E7", "I", "B", "UP"]
+ignore = [
+    "B008",   # Qt default args like QModelIndex() are fine
+    "UP007",  # keep Optional[...] style used across the project
+    "UP045",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"*.spec" = ["F821"]
